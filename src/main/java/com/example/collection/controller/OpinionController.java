@@ -6,12 +6,14 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.CrossOrigin;
 
 import com.example.collection.model.Opinion;
 import com.example.collection.service.OpinionService;
 
 @RestController
 @RequestMapping("/api/opiniones")
+@CrossOrigin(origins = "*")
 public class OpinionController {
 
     @Autowired
